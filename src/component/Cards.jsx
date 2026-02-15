@@ -3,25 +3,25 @@ import React from 'react'
 export default function Cards() {
   return (
     <div>
-         <section id="products" className="products">
-        <h2>Our Best Sellers</h2>
+      <section id="products" className="products">
+        <h2>Featured Pieces</h2>
         <div className="product-grid">
           <div className="card">
-            <img src="https://tse2.mm.bing.net/th/id/OIP.vI4huJVQgujztA5WchzZYgHaHa?pid=Api&P=0&h=220" alt="Lipstick" />
-            <h3>Matte Lipstick</h3>
-            <p>$19.99</p>
+            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=400&h=400&fit=crop" alt="Gold Diamond Ring" />
+            <h3>Gold Diamond Ring</h3>
+            <p>$299.99</p>
           </div>
 
           <div className="card">
-            <img src="https://tse2.mm.bing.net/th/id/OIP.s_SBaLq0lz7GpAtJPVRqzAHaHt?pid=Api&P=0&h=220" alt="Foundation" />
-            <h3>Silk Foundation</h3>
-            <p>$29.99</p>
+            <img src="https://images.unsplash.com/photo-1515562141207-5dfd30fbc672?w=400&h=400&fit=crop" alt="Pearl Necklace" />
+            <h3>Pearl Necklace</h3>
+            <p>$399.99</p>
           </div>
 
           <div className="card">
-            <img src="https://tse4.mm.bing.net/th/id/OIP.UXPzLlmK88lfqwXPqxrpBwHaHa?pid=Api&P=0&h=220" alt="Eyeshadow" />
-            <h3>Glow Eyeshadow</h3>
-            <p>$24.99</p>
+            <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&h=400&fit=crop" alt="Gold Bracelet" />
+            <h3>Gold Bracelet</h3>
+            <p>$349.99</p>
           </div>
         </div>
       </section>
