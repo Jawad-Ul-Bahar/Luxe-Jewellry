@@ -13,7 +13,7 @@ export default function Cards() {
           </div>
 
           <div className="card">
-            <img src="https://images.unsplash.com/photo-1515562141207-5dfd30fbc672?w=400&h=400&fit=crop" alt="Pearl Necklace" />
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5MI9iDzlHC4_yAimvMpd7ia8NMJImmySmDw&s" alt="Pearl Necklace" />
             <h3>Pearl Necklace</h3>
             <p>$399.99</p>
           </div>

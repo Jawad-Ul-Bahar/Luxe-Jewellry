@@ -1,13 +1,17 @@
 import React from 'react'
 
-export default function Hero() {
+export default function Hero({ onShopNow }) {
+  const handleShopNow = () => {
+    if (onShopNow) {
+      onShopNow()
+    }
+  }
+
   return (
-    <div>
-        <section id="home" className="hero">
-        <h2>Unleash Your Inner Glow ✨</h2>
-        <p>Premium makeup products for every skin tone.</p>
-        <button>Shop Now</button>
-      </section>
-    </div>
+    <section className="hero">
+      <h2>Exquisite Jewelry Crafted for You ✨</h2>
+      <p>Luxury jewelry pieces for every occasion. Timeless elegance in every detail.</p>
+      <button onClick={handleShopNow}>Explore Collection</button>
+    </section>
   )
 }
